@@ -15,3 +15,6 @@ coverage/
 .vite/
 
 prompt.txt
+
+# TypeScript build cache
+*.tsbuildinfo

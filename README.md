@@ -48,7 +48,7 @@ If you need a *native* in-Outlook signature shown in the compose window, that re
 ```bash
 git clone <this repo>
 cd opensignature365
-npm install
+npm ci --include=dev
 cp .env.example .env       # fill in Microsoft credentials when you have them
 npm run dev                # starts API on :4070 and web on :4071 (proxy → :4070)
 ```
