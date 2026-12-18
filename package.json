@@ -1,6 +1,6 @@
 {
   "name": "opensignature365",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Open-source admin tool for creating, versioning, previewing, and deploying Microsoft 365 / Outlook email signatures across an Exchange Online tenant.",
   "license": "AGPL-3.0-or-later",
   "type": "module",
